@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px 20px;
+}
+
+
+
+header {
+    a{
+        text-decoration: none;
+        color: #2E7AF4;
+    }
+
+    ul{
+        display: flex;
+        align-items: center;
+        list-style: none;
+        gap: 20px;
+    }
+
+    
+    .nav-bar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo{
+       display: block;
+    }
+    button{
+        background-color: #2E7AF4;
+        padding: 8px;
+        color: white;
+        border: none;
+        cursor: pointer;
+        
+    }
+    
+
+}
