@@ -4,16 +4,17 @@
     box-sizing: border-box;
 }
 
-
+/* ეს ვრაპერი თუ გამოგადგებათ შეგიძლიათ გამოიყენოთ */
 .wrapper {
   max-width: 1100px;
   margin: 0 auto;
   padding: 15px 20px;
 }
-
+ 
 
 
 header {
+    
     a{
         text-decoration: none;
         color: #2E7AF4;
